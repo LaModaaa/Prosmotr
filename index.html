@@ -12,14 +12,14 @@
   <link rel="icon" href="img/vk/favicon.png">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src https://yandex.ru; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
-  <link rel="preload" as="image" href="img/new/hero.webp" media="(min-width: 601px)">
+  <link rel="preload" as="image" href="img/new/hero.webp?v=26" media="(min-width: 601px), (min-resolution: 1.5dppx)">
   <link rel="stylesheet" href="css/site.css?v=25">
   <link rel="stylesheet" href="css/site-sections.css?v=25">
   <link rel="stylesheet" href="css/site-motion.css?v=25">
   <link rel="stylesheet" href="css/site-new.css?v=25">
   <link rel="stylesheet" href="css/site-mobile.css?v=25">
   <link rel="stylesheet" href="css/access.css">
-  <link rel="stylesheet" href="css/studio.css?v=25">
+  <link rel="stylesheet" href="css/studio.css?v=26">
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -43,7 +43,7 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-label="MRinBLACK">
       <div class="hero__photo">
-        <picture><source media="(max-width: 600px)" srcset="img/new/hero-small.webp"><img src="img/new/hero.webp" alt="Оформление бороды триммером" fetchpriority="high"></picture>
+        <picture><source media="(max-width: 600px) and (resolution < 1.5dppx)" srcset="img/new/hero-small.webp"><img src="img/new/hero.webp?v=26" alt="Оформление бороды триммером" fetchpriority="high"></picture>
       </div>
       <div class="wrap cover">
         <div class="cover__copy">
@@ -284,4 +284,3 @@
   <script src="js/v4-vk.js?v=25" defer></script>
 </body>
 </html>
-
