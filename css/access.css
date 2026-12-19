@@ -1,0 +1,51 @@
+:root {
+  --display: "Arial Black", "Segoe UI Black", system-ui, sans-serif;
+  --text: system-ui, sans-serif;
+  --graphite: #a4ada6;
+  --oak: #e6b681;
+  --red: #c41d29;
+}
+html { scroll-padding-block: 88px 96px; }
+.top { background: linear-gradient(#0e1a15, rgba(14,26,21,.88) 65%, transparent); }
+.hero__word, .h2, .coupon__value, .bigcta span { font-weight: 900; letter-spacing: -.035em; }
+.hero__word .in, .branch dd a:hover { color: #ff777a; }
+.js .visit__steps li, .coupon__label, .coupon__stub p { opacity: 1; }
+:focus-visible, .menu li:focus-visible { outline: 3px solid #ffdc92; outline-offset: 3px; }
+.works__track button:focus-visible, .branch__map button:focus-visible { outline-offset: -5px; }
+.skip { position: fixed; top: -100px; left: 12px; z-index: 99; background: var(--green); padding: 14px; }
+.skip:focus { top: 12px; }
+.note { margin-top: 16px; color: var(--bone-dim); font-size: 15px; }
+.note a, .info a, .foot a { text-underline-offset: .22em; }
+.info { padding-block: 32px 80px; }
+.info .h2 { margin-bottom: 32px; }
+.info details { border-top: 1px solid #43574c; }
+.info details:last-child { border-bottom: 1px solid #43574c; }
+.info summary { cursor: pointer; font-size: clamp(18px,2vw,24px); font-weight: 650; padding: 21px 0; }
+.info summary::marker { color: var(--oak); }
+.info details[open] { padding-bottom: 20px; }
+.info details[open] summary, .info a { color: var(--oak); }
+.info p, #map-choice p { max-width: 70ch; margin-bottom: 16px; color: #d3dad2; }
+#map-choice { background: var(--green); color: var(--bone); margin: auto; width: min(94vw,480px); padding: clamp(16px,4vw,32px); border: 1px solid #647568; }
+#map-choice::backdrop { background: #05100bd9; }
+#map-choice h2 { margin-bottom: 12px; }
+#map-choice .btn, .info .btn { background: transparent; color: var(--bone); margin: 6px 8px 6px 0; cursor: pointer; border-color: var(--bone-dim); }
+.branch__map button { color: var(--bone); }
+@media (prefers-reduced-motion: reduce) {
+  .works__track { overflow-x: auto; }
+  html { scroll-behavior: auto; }
+}
+.hero__photo img { position: absolute; inset: 0; }
+.hero__photo { min-width: 0; }
+main:focus { outline: none; }
+@media (max-width: 860px) {
+  .hero { grid-template-rows: clamp(245px, 46svh, 510px) 3px auto; }
+  .hero__lead, .hero__cta { margin-top: 21px; }
+  .hero__photo img { object-position: 45% 39%; }
+}
+@media (max-width: 420px) {
+  .menu__row { gap: 6px; }
+  .menu__dots { min-width: 4px; }
+  .menu li.is-active { padding-left: 10px; }
+  .menu__name { overflow-wrap: anywhere; }
+  .hero__cta .btn { padding-inline: 12px; }
+}
